@@ -8,19 +8,19 @@
 .m{font-family:"Wrapped Mono",ui-monospace,monospace;font-weight:600}</style>
 <rect x="-24" width="1048" height="499" rx="12" fill="#0d1117"/>
 <rect x="0" y="14" width="192" height="5" rx="2.5" fill="#ffffff"/><rect x="202" y="14" width="192" height="5" rx="2.5" fill="#ffffff"/><rect x="404" y="14" width="192" height="5" rx="2.5" fill="#ffffff"/><rect x="606" y="14" width="192" height="5" rx="2.5" fill="#ffffff"/><rect x="808" y="14" width="192" height="5" rx="2.5" fill="#484f58"/>
-<text class="m" x="0" y="82" font-size="21" fill="#ffffff" letter-spacing="1.5" >EVERY DAY OF 2026</text>
-<text class="m" x="0.0" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >JAN</text>
-<text class="m" x="94.7" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >FEB</text>
-<text class="m" x="170.5" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >MAR</text>
-<text class="m" x="246.3" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >APR</text>
-<text class="m" x="322.0" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >MAY</text>
-<text class="m" x="416.8" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >JUN</text>
-<text class="m" x="492.5" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >JUL</text>
-<text class="m" x="568.3" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >AUG</text>
-<text class="m" x="663.0" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >SEP</text>
-<text class="m" x="738.8" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >OCT</text>
-<text class="m" x="833.5" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >NOV</text>
-<text class="m" x="909.3" y="138" font-size="18" fill="#8b949e" letter-spacing="1" >DEC</text>
+<text class="m" x="0" y="82" font-size="23" fill="#ffffff" letter-spacing="1.5" >EVERY DAY OF 2026</text>
+<text class="m" x="0.0" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >JAN</text>
+<text class="m" x="94.7" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >FEB</text>
+<text class="m" x="170.5" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >MAR</text>
+<text class="m" x="246.3" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >APR</text>
+<text class="m" x="322.0" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >MAY</text>
+<text class="m" x="416.8" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >JUN</text>
+<text class="m" x="492.5" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >JUL</text>
+<text class="m" x="568.3" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >AUG</text>
+<text class="m" x="663.0" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >SEP</text>
+<text class="m" x="738.8" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >OCT</text>
+<text class="m" x="833.5" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >NOV</text>
+<text class="m" x="909.3" y="138" font-size="21" fill="#8b949e" letter-spacing="1" >DEC</text>
 <rect x="0.0" y="227.8" width="14.9" height="14.9" rx="4" fill="#1c232c"/>
 <rect x="0.0" y="246.7" width="14.9" height="14.9" rx="4" fill="#1c232c"/>
 <rect x="0.0" y="265.7" width="14.9" height="14.9" rx="4" fill="#1c232c"/>
@@ -374,7 +374,7 @@
 <rect x="947.2" y="227.8" width="14.9" height="14.9" rx="4" fill="#d4f53c" fill-opacity="0.3"/>
 <rect x="947.2" y="246.7" width="14.9" height="14.9" rx="4" fill="#d4f53c" fill-opacity="0.75"/>
 <rect x="947.2" y="265.7" width="14.9" height="14.9" rx="4" fill="#d4f53c" fill-opacity="0.3"/>
-<rect x="966.1" y="152.0" width="14.9" height="14.9" rx="4" fill="#d4f53c" fill-opacity="0.3"/>
+<rect x="966.1" y="152.0" width="14.9" height="14.9" rx="4" fill="#d4f53c" fill-opacity="0.5"/>
 <rect x="966.1" y="170.9" width="14.9" height="14.9" rx="4" fill="none" stroke="#1c232c" stroke-width="1.5"/>
 <rect x="966.1" y="189.9" width="14.9" height="14.9" rx="4" fill="none" stroke="#1c232c" stroke-width="1.5"/>
 <rect x="966.1" y="208.8" width="14.9" height="14.9" rx="4" fill="none" stroke="#1c232c" stroke-width="1.5"/>
@@ -387,10 +387,10 @@
 <rect x="985.1" y="208.8" width="14.9" height="14.9" rx="4" fill="none" stroke="#1c232c" stroke-width="1.5"/>
 <rect x="985.1" y="227.8" width="14.9" height="14.9" rx="4" fill="none" stroke="#1c232c" stroke-width="1.5"/>
 <rect x="0" y="304.60377358490564" width="490" height="164" rx="28" fill="#ff6eb4"/>
-<text class="m" x="32" y="350.60377358490564" font-size="21" fill="#0d0d0d" letter-spacing="1.5" >ACTIVE DAYS</text>
+<text class="m" x="32" y="350.60377358490564" font-size="23" fill="#0d0d0d" letter-spacing="1.5" >ACTIVE DAYS</text>
 <text class="d" x="28" y="430.60377358490564" font-size="84" fill="#0d0d0d" >135</text>
 <rect x="510" y="304.60377358490564" width="490" height="164" rx="28" fill="#d4f53c"/>
-<text class="m" x="542" y="350.60377358490564" font-size="21" fill="#0d0d0d" letter-spacing="1.5" >BUSIEST DAY</text>
+<text class="m" x="542" y="350.60377358490564" font-size="23" fill="#0d0d0d" letter-spacing="1.5" >BUSIEST DAY</text>
 <text class="d" x="538" y="430.60377358490564" font-size="84" fill="#0d0d0d" >Nov 23</text>
-<text class="m" x="968" y="349.60377358490564" font-size="18" fill="#0d0d0d" letter-spacing="1" text-anchor="end">143 CONTRIBUTIONS</text>
+<text class="m" x="968" y="349.60377358490564" font-size="21" fill="#0d0d0d" letter-spacing="1" text-anchor="end">143 CONTRIBUTIONS</text>
 </svg>

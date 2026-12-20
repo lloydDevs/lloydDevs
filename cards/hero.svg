@@ -8,7 +8,7 @@
 .m{font-family:"Wrapped Mono",ui-monospace,monospace;font-weight:600}</style>
 <rect x="-24" width="1048" height="540" rx="12" fill="#0d1117"/>
 <rect x="0" y="14" width="192" height="5" rx="2.5" fill="#ffffff"/><rect x="202" y="14" width="192" height="5" rx="2.5" fill="#484f58"/><rect x="404" y="14" width="192" height="5" rx="2.5" fill="#484f58"/><rect x="606" y="14" width="192" height="5" rx="2.5" fill="#484f58"/><rect x="808" y="14" width="192" height="5" rx="2.5" fill="#484f58"/>
-<text class="m" x="24" y="92" font-size="21" fill="#d4f53c" letter-spacing="1.5" >GITHUB WRAPPED · @LLOYDDEVS</text>
+<text class="m" x="24" y="92" font-size="23" fill="#d4f53c" letter-spacing="1.5" >GITHUB WRAPPED · @LLOYDDEVS</text>
 <circle cx="845" cy="188" r="148" fill="#d4f53c"/>
 <rect x="-72" y="-78" width="144" height="156" rx="24" fill="#1a0dff" transform="translate(738 350) rotate(-9)"/>
 <path fill="#ff6eb4" d="M802 510A198 198 0 0 1 1000 312V482a28 28 0 0 1-28 28Z"/>
@@ -16,5 +16,5 @@
 <text class="d" x="20" y="208" font-size="124" fill="#ffffff" >Lloyd’s</text>
 <text class="d" x="20" y="322" font-size="124" fill="#d4f53c" >2026</text>
 <text class="d" x="20" y="436" font-size="124" fill="#ffffff" >Wrapped</text>
-<text class="t" x="24" y="502" font-size="28" fill="#ffffff" >Building with PHP, Vue and TypeScript.</text>
+<text class="t" x="24" y="502" font-size="32" fill="#ffffff" >Building with PHP, Vue and TypeScript.</text>
 </svg>

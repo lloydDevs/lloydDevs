@@ -18,8 +18,8 @@ const shortDate = (d) => `${MONTHS[Number(d.slice(5, 7)) - 1].slice(0, 3)} ${Num
 // Type: "d" is the heavy display face, "t" the lighter text cut, "m" the mono labels.
 const text = (cls, x, y, size, fill, str, extra = "") =>
   `<text class="${cls}" x="${x}" y="${y}" font-size="${size}" fill="${fill}" ${extra}>${esc(str)}</text>`;
-const label = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 21, fill, str.toUpperCase(), `letter-spacing="1.5" ${extra}`);
-const note = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 18, fill, str.toUpperCase(), `letter-spacing="1" ${extra}`);
+const label = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 23, fill, str.toUpperCase(), `letter-spacing="1.5" ${extra}`);
+const note = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 21, fill, str.toUpperCase(), `letter-spacing="1" ${extra}`);
 const tile = (x, y, w, h, fill) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="28" fill="${fill}"/>`;
 const sparkle = (x, y, r, fill) =>
   `<path transform="translate(${x} ${y}) scale(${r})" fill="${fill}" d="M0-1C.1-.28.28-.1 1 0 .28.1.1.28 0 1-.1.28-.28.1-1 0-.28-.1-.1-.28 0-1Z"/>`;
@@ -73,7 +73,7 @@ export function hero(s, cfg, fonts) {
     text("d", 20, 208, fit(owner, 124, 620), C.white, owner),
     text("d", 20, 322, 124, C.lime, s.year),
     text("d", 20, 436, 124, C.white, "Wrapped"),
-    text("t", 24, 502, 28, C.white, tagline),
+    text("t", 24, 502, 32, C.white, tagline),
   ].join("\n")) };
 }
 
@@ -93,8 +93,8 @@ export function stats(s, cfg, fonts) {
   const legend = s.languages.map((l, i) => {
     const lx = i * 200;
     return `<circle cx="${lx + 10}" cy="899" r="8" fill="${langColours[i]}"/>` +
-      text("t", lx + 28, 906, 21, C.white, l.name) +
-      note(lx + 28, 932, `${(l.share * 100).toFixed(0)}%`, C.dim);
+      text("t", lx + 28, 907, 24, C.white, l.name) +
+      note(lx + 28, 936, `${(l.share * 100).toFixed(0)}%`, C.dim);
   }).join("");
 
   return { alt, svg: card(956, alt, fonts, [
@@ -109,7 +109,7 @@ export function stats(s, cfg, fonts) {
     label(688, 98, "Longest streak"),
     text("d", 682, 236, 148, C.ink, s.longestStreak),
     text("t", 688, 292, 32, C.ink, s.longestStreak === 1 ? "day in a row" : "days in a row"),
-    note(688, 384, `Current streak: ${plural(s.currentStreak, "day")}`),
+    note(688, 384, `Current: ${plural(s.currentStreak, "day")}`),
 
     tile(0, 436, 320, 290, C.lavender),
     label(32, 484, "Best month"),
@@ -125,7 +125,7 @@ export function stats(s, cfg, fonts) {
     label(712, 484, "Stars", C.white),
     sparkle(942, 492, 32, C.lime),
     text("d", 708, 636, 100, C.white, num(s.stars)),
-    note(712, 694, `Across ${s.publicRepos} public repos`, C.white),
+    note(712, 694, plural(s.publicRepos, "public repo"), C.white),
 
     label(0, 800, "Top languages", C.white),
     text("d", W, 802, 46, C.white, top.name, `text-anchor="end"`),
