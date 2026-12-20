@@ -1,0 +1,29 @@
+name: Update GitHub Wrapped
+
+on:
+  schedule:
+    - cron: "15 16 * * *" # 00:15 in Manila
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: wrapped
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/generate.mjs
+        env:
+          WRAPPED_TOKEN: ${{ secrets.WRAPPED_TOKEN }}
+      - name: Commit changed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cards README.md
+          git diff --cached --quiet || (git commit -m "Update wrapped cards" && git push)
