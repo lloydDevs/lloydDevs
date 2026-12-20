@@ -1,5 +1,4 @@
 // node scripts/generate.mjs : fetch stats, draw the cards, refresh README.md
-import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fetchStats } from "./fetch-stats.mjs";
 import { loadFonts } from "./fonts.mjs";
@@ -17,9 +16,7 @@ const images = [];
 for (const name of ["hero", "stats", "rhythm", "year", "outro"]) {
   const { svg, alt } = cards[name](stats, cfg, fonts);
   await writeFile(new URL(`cards/${name}.svg`, root), svg);
-  // The hash changes with the card, so browsers never show a stale copy.
-  const version = createHash("sha256").update(svg).digest("hex").slice(0, 8);
-  images.push(`<img src="./cards/${name}.svg?v=${version}" width="${cfg.width ?? "100%"}" alt="${escAttr(alt)}">`);
+  images.push(`<img src="./cards/${name}.svg" width="${cfg.width ?? "100%"}" alt="${escAttr(alt)}">`);
 }
 
 const links = Object.entries(cfg.links).map(([name, url]) => `<a href="${escAttr(url)}">${name}</a>`).join(" · ");
