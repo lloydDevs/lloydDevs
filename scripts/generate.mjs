@@ -16,7 +16,7 @@ const images = [];
 for (const name of ["hero", "stats", "rhythm", "year", "outro"]) {
   const { svg, alt } = cards[name](stats, cfg, fonts);
   await writeFile(new URL(`cards/${name}.svg`, root), svg);
-  images.push(`<img src="./cards/${name}.svg" width="${cfg.width ?? 440}" alt="${escAttr(alt)}">`);
+  images.push(`<img src="./cards/${name}.svg" width="${cfg.width ?? "100%"}" alt="${escAttr(alt)}">`);
 }
 
 const links = Object.entries(cfg.links).map(([name, url]) => `<a href="${escAttr(url)}">${name}</a>`).join(" · ");

@@ -20,7 +20,7 @@ Without the token, the workflow stops and the existing cards stay as they are.
 Edit `config.json`:
 
 - `tagline`: `"auto"` lists your top three languages. Any other text is shown as written.
-- `width`: card width in pixels on your profile. The README column is about 830 wide.
+- `width`: card width on your profile. `"100%"` fills the README column; a number such as `600` sets it in pixels.
 - `links`: shown under the first card, for example `{ "LinkedIn": "https://...", "Email": "mailto:..." }`.
 - `year`: `"auto"` follows the current year. Use a number such as `2026` to freeze it.
 
