@@ -127,14 +127,14 @@ export async function fetchStats({ login, year, timezone }) {
 
   if (!events.length) throw new Error("No activity found. Keeping the existing cards.");
 
-  const publicRepos = repos.filter((r) => !r.private && !r.fork && r.owner.login.toLowerCase() === login.toLowerCase());
+  const ownRepos = repos.filter((r) => !r.fork && r.owner.login.toLowerCase() === login.toLowerCase());
 
   return {
     year, today, commits, reposTouched,
     prs: prs.length,
     issues: issues.length,
-    stars: publicRepos.reduce((n, r) => n + r.stargazers_count, 0),
-    publicRepos: publicRepos.length,
+    stars: ownRepos.reduce((n, r) => n + r.stargazers_count, 0),
+    ownRepos: ownRepos.length,
     ...summarise(events, year, today),
     languages: topLanguages(langScore),
   };

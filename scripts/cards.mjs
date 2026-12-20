@@ -113,7 +113,7 @@ export function stats(s, cfg, fonts) {
     small(0, 0, C.pink, C.ink, "Longest streak", num(s.longestStreak), `Current: ${plural(s.currentStreak, "day")}`, s.longestStreak === 1 ? "day" : "days"),
     small(1, 0, C.lavender, C.ink, "Best month", MONTHS[best].slice(0, 3), plural(s.months[best], "contribution")),
     small(0, 1, C.orange, C.ink, "Best day", WEEKDAYS[day].slice(0, 3), `${num(s.weekdays[day])} on ${WEEKDAYS[day]}s`),
-    small(1, 1, C.blue, C.white, "Stars", num(s.stars), plural(s.publicRepos, "public repo")),
+    small(1, 1, C.blue, C.white, "Stars", num(s.stars), `Across ${plural(s.ownRepos, "repo")}`),
     sparkle(968, 222, 18, C.lime),
     label(0, 368, "Top languages", C.white),
     text("d", W, 371, 34, C.white, top.name, `text-anchor="end"`),

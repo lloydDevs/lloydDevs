@@ -31,4 +31,4 @@ Text outside the `wrapped` markers in `README.md` is never changed.
 - Contributions are your commits on default branches, plus pull requests and issues you opened, private repos included.
 - Days and hours use the timezone in `config.json`.
 - Languages are weighted by how many commits you made in each repo.
-- Only totals are published. Private repo names never appear. The public star and repo counts cover your own public, non-fork repos.
+- Only totals are published. Private repo names never appear. Stars cover all repos you own, except forks.
