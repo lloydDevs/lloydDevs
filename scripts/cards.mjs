@@ -18,8 +18,8 @@ const shortDate = (d) => `${MONTHS[Number(d.slice(5, 7)) - 1].slice(0, 3)} ${Num
 // Type: "d" is the heavy display face, "t" the lighter text cut, "m" the mono labels.
 const text = (cls, x, y, size, fill, str, extra = "") =>
   `<text class="${cls}" x="${x}" y="${y}" font-size="${size}" fill="${fill}" ${extra}>${esc(str)}</text>`;
-const label = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 19, fill, str.toUpperCase(), `letter-spacing="1.5" ${extra}`);
-const note = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 16, fill, str.toUpperCase(), `letter-spacing="1" ${extra}`);
+const label = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 21, fill, str.toUpperCase(), `letter-spacing="1.5" ${extra}`);
+const note = (x, y, str, fill = C.ink, extra = "") => text("m", x, y, 18, fill, str.toUpperCase(), `letter-spacing="1" ${extra}`);
 const tile = (x, y, w, h, fill) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="28" fill="${fill}"/>`;
 const sparkle = (x, y, r, fill) =>
   `<path transform="translate(${x} ${y}) scale(${r})" fill="${fill}" d="M0-1C.1-.28.28-.1 1 0 .28.1.1.28 0 1-.1.28-.28.1-1 0-.28-.1-.1-.28 0-1Z"/>`;

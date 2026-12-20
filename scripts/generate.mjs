@@ -16,12 +16,12 @@ const images = [];
 for (const name of ["hero", "stats", "rhythm", "year", "outro"]) {
   const { svg, alt } = cards[name](stats, cfg, fonts);
   await writeFile(new URL(`cards/${name}.svg`, root), svg);
-  images.push(`<img src="./cards/${name}.svg" width="100%" alt="${escAttr(alt)}">`);
+  images.push(`<img src="./cards/${name}.svg" width="${cfg.width ?? 600}" alt="${escAttr(alt)}">`);
 }
 
 const links = Object.entries(cfg.links).map(([name, url]) => `<a href="${escAttr(url)}">${name}</a>`).join(" · ");
-if (links) images.splice(1, 0, `<p align="center">${links}</p>`);
-const block = `${START}\n${images.join("\n")}\n${END}`;
+if (links) images.splice(1, 0, `<p>${links}</p>`);
+const block = `${START}\n<div align="center">\n${images.join("\n")}\n</div>\n${END}`;
 
 // Only the part between the markers is replaced, so you can write around it.
 const readme = new URL("README.md", root);
